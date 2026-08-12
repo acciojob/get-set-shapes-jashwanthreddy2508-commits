@@ -12,7 +12,7 @@ class Rectangle {
 		return this._height;
 	}
 	
-	area(){
+	getArea(){
 		return this._width*this._height;
 	}
 }
