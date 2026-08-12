@@ -21,7 +21,7 @@ class Square extends Rectangle{
 	constructor(side){
 		super(side,side)
 	}
-	perimeter(){
+	getPerimeter(){
 		return 4*this._width;
 	}
 }
